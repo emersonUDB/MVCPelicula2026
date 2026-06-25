@@ -1,0 +1,17 @@
+﻿
+@{
+    ViewData["Title"] = "Bienvenido"; 
+}
+
+<h1>Bienvenido</h1>
+
+<ul>
+    @{
+        int numVeces = (int?)ViewData["NumVeces"] ?? 0;
+        for (int i = 0; i < numVeces; i++)
+        {
+            <li>@ViewData["nombre"]</li>
+        }
+    }
+</ul>
+
